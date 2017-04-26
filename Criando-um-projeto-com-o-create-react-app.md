@@ -92,4 +92,4 @@ class App extends Component {
 
 Lembre sempre de salvar o arquivo (Ctrl + S) e verifique se as mudanças ocorreram corretamente no navegador.
 
-Em seguida, vamos [Implementar o componente Tweet](https://github.com/tibuurcio/desenvolvimento-web-react/wiki/Implementar-o-componente-Tweet)
+Em seguida, vamos [Implementar o componente Tweet](https://github.com/tibuurcio/desenvolvimento-web-react/wiki/Implementando-o-componente-Tweet)
