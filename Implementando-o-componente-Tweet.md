@@ -29,7 +29,6 @@ var tweet = {
   usuario: {
     nome: "Gabriel",
     sobrenome: "Tibúrcio",
-    username: "tibuurcio",
     foto: "http://placehold.it/100x100",
   },
   data_publicacao: "20/04/2017",
@@ -74,7 +73,7 @@ class Tweet extends React.Component {
     return (
         <div className="tweet-div">
             <img className="img-circle" src={tweet.usuario.foto}/>
-            <div>{tweet.usuario.nome + ' ' + tweet.usuario.sobrenome} <b>@{tweet.usuario.username}</b></div>
+            <div>{tweet.usuario.nome + ' ' + tweet.usuario.sobrenome}</div>
             <p>{tweet.texto}</p>
         </div>
      
@@ -141,7 +140,7 @@ class Avatar extends React.Component {
     return (
         <div>
             <img className="img-circle" src={usuario.foto}/>
-            <div>{usuario.nome + ' ' + usuario.sobrenome} <b>@{usuario.username}</b></div>
+            <div>{usuario.nome + ' ' + usuario.sobrenome}</div>
         </div>
     );
   }
@@ -351,7 +350,6 @@ var tweets = [{
   usuario: {
     nome: "Gabriel",
     sobrenome: "Tiburcio",
-    username: "tibuurcio",
     foto: "http://placehold.it/100x100"
   },
   data_publicacao: "20/04/2017",
@@ -362,7 +360,6 @@ var tweets = [{
   usuario: {
     nome: "Diego",
     sobrenome: "Cabral",
-    username: "diegoect",
     foto: "http://placehold.it/100x100"
   },
   data_publicacao: "20/04/2017",
@@ -373,7 +370,6 @@ var tweets = [{
   usuario: {
     nome: "Orivaldo",
     sobrenome: "Santana",
-    username: "orivaldo",
     foto: "http://placehold.it/100x100"
   },
   data_publicacao: "20/04/2017",
@@ -426,9 +422,3 @@ export default App;
 Assim, criamos uma lista de componentes `Tweet` a partir da lista de objetos tweet e renderizamos a lista no return do método `render()`.
 
 Com isso, finalizamos o exemplo da Aula 02 do curso.
-
-
-
-
-
-
