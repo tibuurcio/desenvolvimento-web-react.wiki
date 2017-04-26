@@ -14,6 +14,7 @@ Aqui você encontrará um tutorial passo a passo de como implementar o projeto d
  - [Comandos básicos do terminal](https://github.com/tibuurcio/desenvolvimento-web-react/wiki/Introdu%C3%A7%C3%A3o-ao-Terminal)
  - Utilizando git e github
  - Por trás do create-react-app
+ - Introduzindo JSX
  - Utilizando bootstrap com react
  - Utilizando MaterialUI com react
 
