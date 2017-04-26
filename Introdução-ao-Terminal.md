@@ -1,5 +1,3 @@
-# Introdução ao terminal
-
 O terminal é uma das ferramentas que mais utilizamos quando estamos desenvolvendo para web. Abaixo você encontrará alguns dos comandos mais utilizados ao se trabalhar com o terminal.
 
 #### Descobrindo o diretório atual em que estamos
